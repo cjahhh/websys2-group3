@@ -12,8 +12,4 @@ Describe who will use your product.
 3. Third feature
 
 ## Team Members
-- Ian Miguel Castigador
-- Christian Joseph Garcia 
-- Alldrine Kyle Cataga
-- James Romel Aquino
-- Joshua Duro
+- Aquino, James Romel P.
