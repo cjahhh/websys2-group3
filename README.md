@@ -13,3 +13,4 @@ Describe who will use your product.
 
 ## Team Members
 - Aquino, James Romel P.
+- Garcia, Christian Joseph C.
