@@ -11,7 +11,4 @@ Describe who will use your product.
 2. Second feature
 3. Third feature
 
-## Team Members
-- Aquino, James Romel P.
-- Garcia, Christian Joseph C.
-- Duro, Sean Joshua N.
+asdgasrhWAEhsw
