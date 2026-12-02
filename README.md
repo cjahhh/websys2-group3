@@ -11,4 +11,9 @@ Describe who will use your product.
 2. Second feature
 3. Third feature
 
-asdgasrhWAEhsw
+## Team Members
+- Castigador, Ian Miguel 
+- Garcia, Christian Joseph 
+- Cataga, Alldrine Kyle 
+- Aquino, James Romel 
+- Duro, Joshua 
